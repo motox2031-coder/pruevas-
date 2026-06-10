@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Usuarios - Web POS SENA</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="s-formulario.css">
+</head>
+<body>
+    <header>
+        <div class="header__logo">
+            <img src="../imagenes/logo 1.jpg" alt="Logo POS SENA">
+        </div>
+        <nav>
+            <a href="../pagina1/pagina.html">inicio</a>
+            <a href="../historia.html">historia</a>
+            <a href="../objetivos.html">objetivos</a>
+            <a href="../pagina3/pagina.html">página 3</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="contenedor">
+            <h2>Registro de Usuarios</h2>
+<form action="conexion.php" method="POST">
+
+    <input type="text" name="nombre" placeholder="Ingrese nombre" required>
+    <input type="email" name="email" placeholder="Ingrese email" required>
+    <input type="password" name="password" placeholder="Ingrese contraseña" required>
+    <button type="submit">Guardar Usuario</button>
+
+</form>
+        </div>
+    </main>
+</body>
+</html>

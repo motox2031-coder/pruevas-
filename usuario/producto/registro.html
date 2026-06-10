@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Web POS SENA</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="registro.css">
+</head>
+<body>
+
+    <header>
+        <div class="header__logo">
+            <img src="../../imagenes/logo 1.jpg" alt="Logo POS SENA" width="80">
+        </div>
+        <nav>
+            <a href="../pagina1/pagina.html">inicio</a>
+            <a href="../historia.html">historia</a>
+            <a href="../objetivos.html">objetivos</a>
+            <a href="../pagina3/pagina.html">página 3</a>
+        </nav>        
+    </header>
+
+    
+    <main>
+        <div class="contenedor">
+            <h2>REGISTRO DE PRODUCTOS</h2>
+
+<form action="registro.php" method="POST"s>
+    <input type="text" name="nombre" placeholder="Ingrese nombre del producto" required>
+    <input type="text" name="codigo" placeholder="Ingrese código del producto" required>
+    <input type="number" name="valor_unitario" placeholder="Ingrese valor unitario" required>
+    <input type="number" name="unidades" placeholder="Ingrese unidades" required>
+
+    <button type="submit">Guardar Producto</button>
+
+</form>
+        </div>
+    </main>
+
+
+
+    
+</body>
+</html>
